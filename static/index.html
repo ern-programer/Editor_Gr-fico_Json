@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editor Gráfico JSON</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Editor Gráfico JSON</h1>
+      <p>API mínima con almacenamiento en archivo para diagramas.</p>
+    </header>
+
+    <section class="panel">
+      <div class="row">
+        <label for="diagramName">Nombre</label>
+        <input id="diagramName" type="text" placeholder="nuevo_diagrama" />
+        <button id="loadBtn">Cargar</button>
+        <button id="saveBtn" class="primary">Guardar</button>
+        <button id="deleteBtn" class="danger">Borrar</button>
+      </div>
+      <div class="row">
+        <label for="diagramList">Diagramas</label>
+        <select id="diagramList"></select>
+        <button id="refreshBtn">Actualizar</button>
+      </div>
+    </section>
+
+    <section class="editor">
+      <label for="diagramJson">JSON del diagrama</label>
+      <textarea id="diagramJson" rows="18" spellcheck="false">{
+  "nodes": [],
+  "edges": []
+}</textarea>
+      <div id="status" class="status"></div>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
